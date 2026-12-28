@@ -1,7 +1,11 @@
+<p align="center">
+  <img src="assets/cover.jpg" alt="SILENT HILL: Townfall - Traversal Stutter Fix" width="100%">
+</p>
+
 <h1 align="center">SILENT HILL: Townfall - Traversal Stutter Fix</h1>
 
 <p align="center">
-  <a href="https://github.com/Vevo999/SilentHill-Townfall-TraversalStutter-Fix/raw/main/download/SilentHill-Townfall-Traversal-Stutter-Fix-1.15.zip"><img src="https://img.shields.io/badge/⬇_DOWNLOAD-v1.15-c8261e?style=for-the-badge" alt="Download v1.15"></a>
+  <a href="https://github.com/Vevo999/SilentHill-Townfall-TraversalStutter-Fix/raw/main/download/SilentHill-Townfall-Traversal-Stutter-Fix-1.16.zip"><img src="https://img.shields.io/badge/⬇_DOWNLOAD-v1.16-c8261e?style=for-the-badge" alt="Download v1.16"></a>
   <img src="https://img.shields.io/badge/Unreal%20Engine-5.6-222?style=for-the-badge" alt="Unreal Engine 5.6">
   <img src="https://img.shields.io/badge/Windows-Steam-555?style=for-the-badge" alt="Windows, Steam">
 </p>
@@ -23,11 +27,11 @@ A small DLL mod for **SILENT HILL: Townfall** (PC, Steam) that reduces the stutt
 
 ## Download
 
-### ⬇️ [Download version 1.15 (zip)](https://github.com/Vevo999/SilentHill-Townfall-TraversalStutter-Fix/raw/main/download/SilentHill-Townfall-Traversal-Stutter-Fix-1.15.zip)
+### ⬇️ [Download version 1.16 (zip)](https://github.com/Vevo999/SilentHill-Townfall-TraversalStutter-Fix/raw/main/download/SilentHill-Townfall-Traversal-Stutter-Fix-1.16.zip)
 
-This is the version tested in the game, on one PC so far (8-thread CPU, 62 GB RAM, RTX 5090, 4K).
+Version 1.16 adapts to each PC: it picks its settings from your CPU, RAM, video memory, FPS and display. It has been played on one PC so far (8-thread CPU, 62 GB RAM, RTX 5090, 4K). The adaptation to other PCs was tested by simulating 8 configurations outside the game, so reports from other machines are welcome.
 
-**Beta:** [1.16-beta (zip)](https://github.com/Vevo999/SilentHill-Townfall-TraversalStutter-Fix/raw/main/download/SilentHill-Townfall-Traversal-Stutter-Fix-1.16-beta.zip) adapts more settings to your CPU, RAM and video memory, and may suit a PC with less than 16 GB of VRAM better. It has only been tested outside the game, by simulating different PCs. **It has not been played yet.**
+Previous version: [1.15 (zip)](https://github.com/Vevo999/SilentHill-Townfall-TraversalStutter-Fix/raw/main/download/SilentHill-Townfall-Traversal-Stutter-Fix-1.15.zip), with fixed settings, tuned on that same PC.
 
 ## What it does
 
@@ -45,7 +49,7 @@ This is the version tested in the game, on one PC so far (8-thread CPU, 62 GB RA
 
 ## Results
 
-Measured with 1.15 in a 222-second session on the test PC: 106 FPS average, 81 FPS 1% low, 2.6% of frames off pace by more than 1 ms, and a worst frame of 19 ms. About 2 spikes per minute above 5 ms remain.
+Measured with 1.15 in a 222-second session on that PC: 106 FPS average, 81 FPS 1% low, 2.6% of frames off pace by more than 1 ms, and a worst frame of 19 ms. About 2 spikes per minute above 5 ms remain. On that PC, 1.16 picks the same values as 1.15. Its own numbers will be added later.
 
 There is no controlled comparison with the unmodified game yet, and your results will depend on your PC. No mod can promise zero stutter.
 
@@ -116,11 +120,11 @@ Um mod em DLL para **SILENT HILL: Townfall** (PC, Steam) que reduz os engasgos a
 
 ## Baixar
 
-### ⬇️ [Baixar a versão 1.15 (zip)](https://github.com/Vevo999/SilentHill-Townfall-TraversalStutter-Fix/raw/main/download/SilentHill-Townfall-Traversal-Stutter-Fix-1.15.zip)
+### ⬇️ [Baixar a versão 1.16 (zip)](https://github.com/Vevo999/SilentHill-Townfall-TraversalStutter-Fix/raw/main/download/SilentHill-Townfall-Traversal-Stutter-Fix-1.16.zip)
 
-Esta é a versão testada no jogo, em um único PC até agora (processador de 8 threads, 62 GB de RAM, RTX 5090, 4K).
+A versão 1.16 se adapta a cada PC: ela escolhe os ajustes pelo seu processador, RAM, memória de vídeo, FPS e tela. Até agora ela foi jogada em um PC (processador de 8 threads, 62 GB de RAM, RTX 5090, 4K). A adaptação a outros PCs foi testada simulando 8 configurações fora do jogo, então relatos de outras máquinas são bem-vindos.
 
-**Beta:** a [1.16-beta (zip)](https://github.com/Vevo999/SilentHill-Townfall-TraversalStutter-Fix/raw/main/download/SilentHill-Townfall-Traversal-Stutter-Fix-1.16-beta.zip) adapta mais ajustes ao seu processador, RAM e memória de vídeo, e pode servir melhor em PCs com menos de 16 GB de VRAM. Ela só foi testada fora do jogo, simulando PCs diferentes. **Ainda não foi jogada.**
+Versão anterior: [1.15 (zip)](https://github.com/Vevo999/SilentHill-Townfall-TraversalStutter-Fix/raw/main/download/SilentHill-Townfall-Traversal-Stutter-Fix-1.15.zip), com ajustes fixos, afinados nesse mesmo PC.
 
 ## O que faz
 
@@ -138,7 +142,7 @@ Esta é a versão testada no jogo, em um único PC até agora (processador de 8 
 
 ## Resultados
 
-Medido com a 1.15 em uma sessão de 222 segundos no PC de teste: média de 106 FPS, 1% low de 81 FPS, 2,6% dos quadros fora do ritmo por mais de 1 ms e pior quadro de 19 ms. Ainda restam cerca de 2 picos por minuto acima de 5 ms.
+Medido com a 1.15 em uma sessão de 222 segundos no PC de teste: média de 106 FPS, 1% low de 81 FPS, 2,6% dos quadros fora do ritmo por mais de 1 ms e pior quadro de 19 ms. Ainda restam cerca de 2 picos por minuto acima de 5 ms. Nesse PC, a 1.16 escolhe os mesmos valores da 1.15. Os números dela entram depois.
 
 Ainda não existe uma comparação controlada com o jogo sem o mod, e o resultado depende do seu PC. Nenhum mod pode prometer zero engasgos.
 
@@ -203,4 +207,4 @@ O código completo está em [`src/`](src), um arquivo C++17 por versão. Para co
 
 ---
 
-<p align="center"><sub>Unofficial fan-made mod, not affiliated with KONAMI or the game's developers. / Mod não oficial feito por fã, sem ligação com a KONAMI ou os desenvolvedores do jogo.</sub></p>
+<p align="center"><sub>Unofficial fan-made mod, not affiliated with KONAMI or the game's developers. SILENT HILL and the cover art belong to their owners (© KONAMI). / Mod não oficial feito por fã, sem ligação com a KONAMI ou os desenvolvedores do jogo. SILENT HILL e a arte da capa pertencem aos seus donos (© KONAMI).</sub></p>
