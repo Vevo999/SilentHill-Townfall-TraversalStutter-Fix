@@ -49,9 +49,19 @@ Previous version: [1.15 (zip)](https://github.com/Vevo999/SilentHill-Townfall-Tr
 
 ## Results
 
-Measured with 1.15 in a 222-second session on that PC: 106 FPS average, 81 FPS 1% low, 2.6% of frames off pace by more than 1 ms, and a worst frame of 19 ms. About 2 spikes per minute above 5 ms remain. On that PC, 1.16 picks the same values as 1.15. Its own numbers will be added later.
+Measured while playing on the test PC (8-thread CPU, RTX 5090, 4K, 240 Hz VRR), with no FPS cap:
 
-There is no controlled comparison with the unmodified game yet, and your results will depend on your PC. No mod can promise zero stutter.
+| | 1.16 (86 s) | 1.15 (222 s) |
+|---|---|---|
+| Average FPS | 104 | 106 |
+| 1% low | 79 FPS | 81 FPS |
+| Frames more than 1 ms off pace | 2.9% | 2.6% |
+| Spikes above 5 ms, per minute | 2.8 | 2.2 |
+| Worst frame | 19.6 ms | 19.3 ms |
+
+On this PC the two versions perform the same: the differences are within the normal variation between parts of the game. What 1.16 adds is adapting to other PCs.
+
+There is no measurement of the game without the mod, and your results will depend on your PC. No mod can promise zero stutter.
 
 ## Shaders: use it with SCSKiller
 
@@ -142,9 +152,19 @@ Versão anterior: [1.15 (zip)](https://github.com/Vevo999/SilentHill-Townfall-Tr
 
 ## Resultados
 
-Medido com a 1.15 em uma sessão de 222 segundos no PC de teste: média de 106 FPS, 1% low de 81 FPS, 2,6% dos quadros fora do ritmo por mais de 1 ms e pior quadro de 19 ms. Ainda restam cerca de 2 picos por minuto acima de 5 ms. Nesse PC, a 1.16 escolhe os mesmos valores da 1.15. Os números dela entram depois.
+Medido jogando no PC de teste (processador de 8 threads, RTX 5090, 4K, 240 Hz VRR), sem teto de FPS:
 
-Ainda não existe uma comparação controlada com o jogo sem o mod, e o resultado depende do seu PC. Nenhum mod pode prometer zero engasgos.
+| | 1.16 (86 s) | 1.15 (222 s) |
+|---|---|---|
+| FPS médio | 104 | 106 |
+| 1% low | 79 FPS | 81 FPS |
+| Quadros mais de 1 ms fora do ritmo | 2,9% | 2,6% |
+| Picos acima de 5 ms, por minuto | 2,8 | 2,2 |
+| Pior quadro | 19,6 ms | 19,3 ms |
+
+Nesse PC as duas versões têm o mesmo desempenho: as diferenças cabem na variação normal entre trechos do jogo. O que a 1.16 traz é a adaptação a outros PCs.
+
+Não existe medição do jogo sem o mod, e o resultado depende do seu PC. Nenhum mod pode prometer zero engasgos.
 
 ## Shaders: use junto com o SCSKiller
 
